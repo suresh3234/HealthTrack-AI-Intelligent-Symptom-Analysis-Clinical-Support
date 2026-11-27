@@ -1,0 +1,118 @@
+{
+  "symptoms": [
+    "fever",
+    "cough",
+    "fatigue",
+    "shortness of breath",
+    "headache",
+    "sore throat",
+    "runny nose",
+    "sneezing",
+    "chest pain",
+    "wheezing",
+    "nausea",
+    "vomiting",
+    "diarrhea",
+    "abdominal pain",
+    "loss of appetite",
+    "joint pain",
+    "muscle aches",
+    "chills",
+    "sweating",
+    "dizziness",
+    "itching",
+    "skin rash",
+    "loss of smell",
+    "nasal congestion",
+    "earache"
+  ],
+  "conditions": {
+    "Common Cold": {
+      "fever": 0.15,
+      "cough": 0.70,
+      "fatigue": 0.40,
+      "headache": 0.30,
+      "sore throat": 0.85,
+      "runny nose": 0.90,
+      "sneezing": 0.85,
+      "nasal congestion": 0.85,
+      "muscle aches": 0.25
+    },
+    "Influenza (Flu)": {
+      "fever": 0.90,
+      "cough": 0.80,
+      "fatigue": 0.90,
+      "headache": 0.80,
+      "sore throat": 0.50,
+      "runny nose": 0.40,
+      "muscle aches": 0.85,
+      "chills": 0.85,
+      "sweating": 0.70
+    },
+    "COVID-19": {
+      "fever": 0.80,
+      "cough": 0.80,
+      "fatigue": 0.80,
+      "shortness of breath": 0.60,
+      "headache": 0.60,
+      "sore throat": 0.50,
+      "loss of smell": 0.75,
+      "muscle aches": 0.65,
+      "chills": 0.60
+    },
+    "Asthma Exacerbation": {
+      "cough": 0.75,
+      "shortness of breath": 0.90,
+      "wheezing": 0.90,
+      "chest pain": 0.50,
+      "fatigue": 0.40
+    },
+    "Gastroenteritis": {
+      "fever": 0.35,
+      "fatigue": 0.60,
+      "headache": 0.30,
+      "nausea": 0.90,
+      "vomiting": 0.85,
+      "diarrhea": 0.95,
+      "abdominal pain": 0.85,
+      "loss of appetite": 0.70,
+      "chills": 0.30
+    },
+    "Migraine": {
+      "headache": 0.98,
+      "nausea": 0.80,
+      "vomiting": 0.40,
+      "dizziness": 0.60,
+      "fatigue": 0.50
+    },
+    "Allergic Rhinitis": {
+      "headache": 0.20,
+      "runny nose": 0.90,
+      "sneezing": 0.95,
+      "itching": 0.85,
+      "nasal congestion": 0.80,
+      "fatigue": 0.30
+    },
+    "Acute Bronchitis": {
+      "fever": 0.40,
+      "cough": 0.95,
+      "fatigue": 0.70,
+      "shortness of breath": 0.45,
+      "chest pain": 0.50,
+      "sore throat": 0.40,
+      "muscle aches": 0.40,
+      "chills": 0.35
+    },
+    "Contact Dermatitis": {
+      "itching": 0.95,
+      "skin rash": 0.95
+    },
+    "Otitis Media": {
+      "fever": 0.65,
+      "headache": 0.50,
+      "earache": 0.95,
+      "fatigue": 0.40,
+      "loss of appetite": 0.35
+    }
+  }
+}
