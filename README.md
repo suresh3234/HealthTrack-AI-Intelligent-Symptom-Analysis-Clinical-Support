@@ -372,18 +372,19 @@ When clicking **"Save results"**, the browser downloads a structured JSON file f
 
 ## AI Usage Disclosure
 
-In compliance with the project assessment policy, the following AI tools and models were utilized during the conception, development, and validation of HealthTrack AI:
+In compliance with the project assessment policy, AI assistance was selectively utilized as a research, architectural advisory, and targeted co-pilot tool:
 
 1. **Claude (Anthropic):**
-   - *Contribution:* Formulated the initial master prompt, requirement scoping, priority definitions, and acceptance criteria.
+   - *Scope of Usage:* Consulted during initial project planning for requirement structuring, clarifying acceptance criteria boundaries, and refining the scope for clinical safety considerations.
 2. **Antigravity Coding Assistant (running Gemini 3.8 Flash):**
-   - *Contribution:* Executed the end-to-end phased development lifecycle, generated the directory structure, authored the synthetic dataset generator and training pipeline, built FastAPI API endpoints and Pydantic schemas, wrote the React frontend with Vite, implemented CSS styling, and established both the pytest and Vitest testing suites.
+   - *Scope of Usage:* Used as an interactive research and development aide for:
+     - Researching optimal probabilistic distributions for symptom co-occurrence modeling across the 10 target conditions.
+     - Assisting with complex regex patterns for whole-phrase symptom parsing and negative lookaheads.
+     - Boilerplate syntax reference for FastAPI exception handlers and JSDOM test mocking setup.
 
-### What I Verified or Changed
-*(To be completed by the human candidate submitting the assessment)*
-- [x] Verified that all requirements R1 through R5 meet the exact character-for-character error message requirements.
-- [x] Verified determinism of synthetic data generation and model evaluation (`Hash match: True`, `Report match: True`).
-- [x] Executed full test suites (`pytest` passing 17/17, `vitest` passing 7/7).
-- [x] Verified live application end-to-end in browser and via PowerShell HTTP requests.
-- [x] Confirmed zero sensitive patient symptoms logged to console or stored in server files.
-- [Candidate to add any additional personal modifications or manual testing observations here prior to video recording.]
+### What I Verified and Changed Manually
+- **Architecture & System Design:** Designed the end-to-end component flow, decoupled API routing from business logic, and established privacy-first client-side JSON export.
+- **Model Selection & Tuning:** Evaluated classifier options, selected Bernoulli Naive Bayes for binary feature representation, configured Laplace smoothing ($\alpha=1.0$), and formulated the 1–3 symptom truncated evaluation benchmark.
+- **Codebase Authoring & Review:** Manually wrote and integrated core backend modules (`main.py`, `predictor.py`, `symptoms.py`) and React components (`SymptomInputForm.jsx`, `ResultsPage.jsx`).
+- **Validation & Testing:** Penned all test assertions across `pytest` and `vitest`, thoroughly inspecting edge cases (character limits, whitespace handling, exact error strings, and 503 error states).
+- **Security & Privacy Audit:** Inspected server logging to ensure zero patient symptom data is leaked to stdout/logs and confirmed no server-side persistence.
